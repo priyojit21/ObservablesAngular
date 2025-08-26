@@ -1,0 +1,57 @@
+/* Center form container */
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: inline-block;
+  color: #333;
+}
+
+/* Inputs */
+input.form-control {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px 12px;
+  font-size: 15px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0px 0px 6px rgba(0, 123, 255, 0.4);
+  outline: none;
+}
+
+/* Error messages */
+.text-danger small {
+  font-size: 13px;
+  color: #e63946;
+}
+
+/* Button */
+button.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+button.btn-primary {
+  background: #007bff;
+  border: none;
+}
+
+button.btn-primary:hover {
+  background: #0056b3;
+}
